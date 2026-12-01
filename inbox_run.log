@@ -77,3 +77,11 @@ To https://github.com/cakardewa/ringkasan-harian.git
    6de5fc7..82edf68  main -> main
 [OK] Tersimpan ke D:\K12 DRIVE\Ringkasan Harian\latest-inbox.html dan D:\K12 DRIVE\Ringkasan Harian\archive\daily_inbox_digest_2026-11-30.html
 [OK] Selesai push ke GitHub Pages.
+warning: in the working copy of 'news_run.log', LF will be replaced by CRLF the next time Git touches it
+[main 92d2a37] Update Email Harian 2026-12-01
+ 3 files changed, 301 insertions(+), 34 deletions(-)
+ create mode 100644 archive/daily_inbox_digest_2026-12-01.html
+To https://github.com/cakardewa/ringkasan-harian.git
+   3871149..92d2a37  main -> main
+[OK] Tersimpan ke D:\K12 DRIVE\Ringkasan Harian\latest-inbox.html dan D:\K12 DRIVE\Ringkasan Harian\archive\daily_inbox_digest_2026-12-01.html
+[OK] Selesai push ke GitHub Pages.
