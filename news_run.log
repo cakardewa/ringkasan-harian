@@ -79,3 +79,17 @@ To https://github.com/cakardewa/ringkasan-harian.git
 [OK] RSS CNN Indonesia Tech: 5 artikel
 [OK] Tersimpan ke D:\K12 DRIVE\Ringkasan Harian\latest-career-news.html dan D:\K12 DRIVE\Ringkasan Harian\archive\CV_Career_News_Digest_2026-11-29.html
 [OK] Selesai push ke GitHub Pages.
+warning: in the working copy of 'inbox_run.log', LF will be replaced by CRLF the next time Git touches it
+[main 3871149] Update Berita CV 2026-11-30
+ 3 files changed, 137 insertions(+), 27 deletions(-)
+ create mode 100644 archive/CV_Career_News_Digest_2026-11-30.html
+To https://github.com/cakardewa/ringkasan-harian.git
+   82edf68..3871149  main -> main
+[OK] RSS Ars Technica: 5 artikel
+[OK] RSS The Verge: 5 artikel
+[OK] RSS MusicRadar: 5 artikel
+[OK] RSS Sound On Sound: 5 artikel
+[OK] RSS Kompas Tekno: 5 artikel
+[OK] RSS CNN Indonesia Tech: 5 artikel
+[OK] Tersimpan ke D:\K12 DRIVE\Ringkasan Harian\latest-career-news.html dan D:\K12 DRIVE\Ringkasan Harian\archive\CV_Career_News_Digest_2026-11-30.html
+[OK] Selesai push ke GitHub Pages.
